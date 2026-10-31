@@ -1,0 +1,7 @@
+name = "voicechat-neoforge-1.21.1-2.6.27" 
+filename = "voicechat-neoforge-1.21.1-2.6.27.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

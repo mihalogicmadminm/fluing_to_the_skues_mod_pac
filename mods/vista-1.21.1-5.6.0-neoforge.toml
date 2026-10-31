@@ -1,0 +1,7 @@
+name = "vista-1.21.1-5.6.0-neoforge" 
+filename = "vista-1.21.1-5.6.0-neoforge.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

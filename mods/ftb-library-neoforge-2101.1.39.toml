@@ -1,0 +1,7 @@
+name = "ftb-library-neoforge-2101.1.39" 
+filename = "ftb-library-neoforge-2101.1.39.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

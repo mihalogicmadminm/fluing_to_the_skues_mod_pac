@@ -1,0 +1,7 @@
+name = "jei-1.21.1-neoforge-19.70.0.468" 
+filename = "jei-1.21.1-neoforge-19.70.0.468.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

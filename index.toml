@@ -13,12 +13,12 @@ file = "mods/AeroEngine-1.3.0.toml"
 hash = "89d7798803d0e820e14163907d5d9be23ac2ee748d45639c3c2257c261225a3e"
 
 [[files]]
-file = "mods/CBCmoreshells-1.4.0.jar"
-hash = "2366af18445481d4acfb76cde82b6fad6fdee0eeab67ffa50bd05a4e59c08fe8"
+file = "mods/CBCmoreshells-1.5.1.jar"
+hash = "31da3b14a4436ea2fd218c626fa1faa29b05ce6e9ee0793029c95037a967851f"
 
 [[files]]
-file = "mods/CBCmoreshells-1.4.0.toml"
-hash = "5092b3b9373a78676a4c21265b355fc35da969750135892f0a08a564f0e09162"
+file = "mods/CBCmoreshells-1.5.1.toml"
+hash = "1e0a5b502cd05e094f22f40fab22b7ff459703a7c5274d1e4ca10c9b45b208c0"
 
 [[files]]
 file = "mods/CreateAeronauticsCopycatWing-1.21.1-1.0.4.jar"
@@ -37,12 +37,12 @@ file = "mods/CreateDragonsPlus-1.11.9.toml"
 hash = "6d44806aabab8a1ee804ffb46d6e7655107a12ddbede604930d8996543032d01"
 
 [[files]]
-file = "mods/CustomSkinLoader_Universal-15.0.1.jar"
-hash = "026d8b38ea93edccd647f60568193e79801a377b7bd4e916dcfc0d5482b767fc"
+file = "mods/CustomSkinLoader_Universal-15.1.jar"
+hash = "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb"
 
 [[files]]
-file = "mods/CustomSkinLoader_Universal-15.0.1.toml"
-hash = "d146198457f5ec7fadc16873da2b3231ba6b5acd7c41ecea71682ff496d214ce"
+file = "mods/CustomSkinLoader_Universal-15.1.toml"
+hash = "8990447a8ad4753a6a30b28b92a7d173979e123aba18b4db48223685d7cabae1"
 
 [[files]]
 file = "mods/FTBQuestsOptimizer-neoforge-3.2.0-1.21.1.jar"
@@ -293,20 +293,20 @@ file = "mods/create_power_loader-2.0.5-mc1.21.1.toml"
 hash = "7d52b9f52abc484847e3cfd6bae69d574c4543141660747c0f02cb9e80dd6b52"
 
 [[files]]
-file = "mods/create_radar-0.4.9.4-1.21.1.jar"
-hash = "4554359fee389b1c255b4cef23ac41e978b2a371cec9e952185f4ec0a90ee930"
+file = "mods/create_radar-5.0.3-1.21.1.jar"
+hash = "fb493b9a6f4306f27c991d9e521a5f9832d98f9bf8666da03ab201da57514028"
 
 [[files]]
-file = "mods/create_radar-0.4.9.4-1.21.1.toml"
-hash = "28957cdd02ecd9ac33e40487fd24f4aaa02adb188d75b3b2286960070f4835e5"
+file = "mods/create_radar-5.0.3-1.21.1.toml"
+hash = "c9202a67586da88f3c5277fb8bd8353e6818647f761d9a7b2dd571baebcc9fd5"
 
 [[files]]
-file = "mods/create_submarine-3.3.0.jar"
-hash = "99709e004c8a7a36cb3439c0200ffd0c8ff5d7ca4fb77d49f76395d803864ba1"
+file = "mods/create_submarine-3.4.5.jar"
+hash = "c5a6aaaf36707c2ae2f55ff0801bcc1111673a0f252dd4ee93f70cb7ff69aeb6"
 
 [[files]]
-file = "mods/create_submarine-3.3.0.toml"
-hash = "d0d8c5d05b88332ba4f5c8e6aee54ed3e2e20a796cf8a6000c1b6332ed4efe19"
+file = "mods/create_submarine-3.4.5.toml"
+hash = "eac4e2acb8ab0b7fd305d9f4f92fc54d3eeef03d97a9ecf379f4245a86b05467"
 
 [[files]]
 file = "mods/create_tweaked_controllers-1.21.1-1.2.7.jar"
@@ -397,20 +397,20 @@ file = "mods/forgified-fabric-api-0.116.14+2.3.0+1.21.1.toml"
 hash = "3d28390b5a3e5a83770b70f64dc1aeb17551063cd6fa1ca6de9f101e0cafbd3c"
 
 [[files]]
-file = "mods/ftb-library-neoforge-2101.1.37.jar"
-hash = "624c2d2d1cbadb946d967e17757bd5b2d129d4d3ed71f2da0c70607d04476ac2"
+file = "mods/ftb-library-neoforge-2101.1.39.jar"
+hash = "ca64bd1b5f335406900f74eeafacea5a3580a3933d61de6b6600a64eb12a9a95"
 
 [[files]]
-file = "mods/ftb-library-neoforge-2101.1.37.toml"
-hash = "66bc78d66676b4238a88b4e47249302ff161fd8631166182806d46cf12aa86d9"
+file = "mods/ftb-library-neoforge-2101.1.39.toml"
+hash = "07872582a5279178865523cacab1de43eb365e90fed8913eba0b3d288f9195ee"
 
 [[files]]
-file = "mods/ftb-quests-neoforge-2101.1.36.jar"
-hash = "6a39982c4b3afc00b1e788041a4f0d394e1659e3b3a6e5d078cd790bc36d0018"
+file = "mods/ftb-quests-neoforge-2101.1.37.jar"
+hash = "6b42457d680108d0af5b8deb21e3fe7b92138209f0683c62441dc360d4fc01d5"
 
 [[files]]
-file = "mods/ftb-quests-neoforge-2101.1.36.toml"
-hash = "3791d0de22fd2389f5f85c1f9ede2ce92944af8f45f9a057805138f909a246e2"
+file = "mods/ftb-quests-neoforge-2101.1.37.toml"
+hash = "077328e2cd46798c17b4d01401f24ffa9e736ff9c5d84fd208ab769a6d55e892"
 
 [[files]]
 file = "mods/ftb-teams-neoforge-2101.1.11.jar"
@@ -429,12 +429,12 @@ file = "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.toml"
 hash = "8d5ae36fb598597270d780753872a05419e1f5fe5a15942f2fd78cba8606d28d"
 
 [[files]]
-file = "mods/jei-1.21.1-neoforge-19.57.0.451.jar"
-hash = "44fcda225b26d14502bb1890512f4356db0a2577a6c63757b92948a6b951180a"
+file = "mods/jei-1.21.1-neoforge-19.70.0.468.jar"
+hash = "9f31cd28dc14a39296a8ff8ea2768af8c8289f7dc9ff0998d62b4273de9a2b9b"
 
 [[files]]
-file = "mods/jei-1.21.1-neoforge-19.57.0.451.toml"
-hash = "b85bdad90a4ed58601ab1a055b64070ab13dad7411d034c640071f7419af213f"
+file = "mods/jei-1.21.1-neoforge-19.70.0.468.toml"
+hash = "37474cc6a4a1c73bce12aa034449912f9267c5795a8a93f3421100782ea06607"
 
 [[files]]
 file = "mods/journeymap-neoforge-1.21.1-6.0.9.jar"
@@ -493,12 +493,12 @@ file = "mods/lootr-neoforge-1.21.1-1.11.38.127.toml"
 hash = "c2881e08b349256b7288a33949f2e3555ee0a0ad2a5d6a4a28707590582b2199"
 
 [[files]]
-file = "mods/moonlight-1.21.1-3.7.1-neoforge.jar"
-hash = "0a755b1f5bfc40e1553c55471ebe42096eb537d5c7fa5fb6b5a5f145656604db"
+file = "mods/moonlight-1.21.1-3.7.2-neoforge.jar"
+hash = "4a9f15108607cc70273f8a0b6eb24e1e99af8eef44bc3ae8681767ca7ce21b0f"
 
 [[files]]
-file = "mods/moonlight-1.21.1-3.7.1-neoforge.toml"
-hash = "4b52e2030b79852438f1d61a3e7ffb8c85aaa1ae229b35f70e01a14de7df0105"
+file = "mods/moonlight-1.21.1-3.7.2-neoforge.toml"
+hash = "9345fa72db9c55131657f0725bb4cfc82a09411c07f239725356f5167df76018"
 
 [[files]]
 file = "mods/oceansdelight-neoforge-1.0.4-1.21.1.jar"
@@ -507,6 +507,14 @@ hash = "30fec2263f77bcd4002995d9fc127a911c964317dbd0e3c54e348954d1722d38"
 [[files]]
 file = "mods/oceansdelight-neoforge-1.0.4-1.21.1.toml"
 hash = "e1d0796b33681a943ca7bde9556a2c67fa59c1ad7649cb4ade8c2f76e61f2c17"
+
+[[files]]
+file = "mods/octo-arms-1.6.0+mc1.21.1.jar"
+hash = "c81d53ee12277a8ac8031574d0b5e8aa6fb5dc1632f3ce5628718eaabf8362cc"
+
+[[files]]
+file = "mods/octo-arms-1.6.0+mc1.21.1.toml"
+hash = "b1668042398b83fb0cf9fbad18987d0b5534b6595f56b18c9ebd995a1768a7a6"
 
 [[files]]
 file = "mods/polymorph-neoforge-1.2.0+1.21.1.jar"
@@ -565,12 +573,12 @@ file = "mods/ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.toml"
 hash = "875f5115eb719e93ad67366244d16de6bf18f4bbd94fe43f95d7ddd97bdb0c7f"
 
 [[files]]
-file = "mods/roxy-1.21.1-NeoForge-0.4.0.jar"
-hash = "d68ed8e8401d5bf46bc8be02ee8abb7bbea7e45978be99398846f781173b90e9"
+file = "mods/roxy-1.21.1-NeoForge-0.4.1.jar"
+hash = "d1417077483742d41d494fc0276c50992edefd11a444c8166ee3125590679498"
 
 [[files]]
-file = "mods/roxy-1.21.1-NeoForge-0.4.0.toml"
-hash = "51183a621c5e0882082e22ea8662eaf9dbe63947e411d1a27c06dea9cbaff456"
+file = "mods/roxy-1.21.1-NeoForge-0.4.1.toml"
+hash = "660e0f7f35821f58e32e3cff62d7153bedcef95f8869927d280df6079e7aa467"
 
 [[files]]
 file = "mods/sable-neoforge-1.21.1-2.0.6.jar"
@@ -597,12 +605,12 @@ file = "mods/sable_sa_compat-1.0.4.toml"
 hash = "9b4dd66dc78dad471b3129d6956226e71e5eeb1eb3aaa3ae829717dac2a4cc18"
 
 [[files]]
-file = "mods/skinlayers3d-neoforge-1.11.3-mc1.21.1.jar"
-hash = "af7dcd6c6a40793adc0f7e57dd8fcc04c9e9bdf9c8ffa4efeb36e22d8b1f79db"
+file = "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
+hash = "0b6594418245efbe4ae2cf7fde133878d56a4c41eff06e231ba7e1a233e0b615"
 
 [[files]]
-file = "mods/skinlayers3d-neoforge-1.11.3-mc1.21.1.toml"
-hash = "01c2adcb46f344178994208723455a8792fcbbb56174a0b70b3470ea9a199cbc"
+file = "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.toml"
+hash = "41ed215bbc9a8051ee3775f135ee4423736d536691cd5e78f4dff99653378dde"
 
 [[files]]
 file = "mods/sliceanddice-4.3.4-neoforge.jar"
@@ -613,12 +621,12 @@ file = "mods/sliceanddice-4.3.4-neoforge.toml"
 hash = "2d40ddd1e69ca3da812ebeaba3430e99592e6e175044d72b01cacf06216408cd"
 
 [[files]]
-file = "mods/sodium-extra-neoforge-0.9.4+mc1.21.1.jar"
-hash = "655b4a25d3d1ccc0f53d0589c676f0a86e46843ae537749048b4b0edc33a0f6f"
+file = "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar"
+hash = "37c33efdee16fc515392fd422b6ec8769cbc1079f6a2eb6cff2072411d511faf"
 
 [[files]]
-file = "mods/sodium-extra-neoforge-0.9.4+mc1.21.1.toml"
-hash = "bac5ee4c076c07db6183f8956b1ee763240f17123d9f04604cb2d380791822f0"
+file = "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.toml"
+hash = "762a766be88970dea3156dfaffcbf13063bb5437cd19e7d1d67cb990a3e4118c"
 
 [[files]]
 file = "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
@@ -637,20 +645,20 @@ file = "mods/sodiumdynamiclights-neoforge-1.0.10-1.21.1.toml"
 hash = "651a35a85bac7f3da90a275743786dcdbd5d37695c04b1d77bde8275e0d77c1a"
 
 [[files]]
-file = "mods/sophisticatedbackpacks-1.21.1-3.26.9.2195.jar"
-hash = "1a5e08329d16ddb3579b0e76e657551ac6b976378ec01d5d173b4827447d694d"
+file = "mods/sophisticatedbackpacks-1.21.1-3.26.18.2235.jar"
+hash = "5ab9275e2bb250a8c69610d55d7a56082da42c51e887ccaadf9b913276a32a84"
 
 [[files]]
-file = "mods/sophisticatedbackpacks-1.21.1-3.26.9.2195.toml"
-hash = "fda8af774afb7cb6a98d6ad80c0381ebd38b674cb410753150b7157050e1fa02"
+file = "mods/sophisticatedbackpacks-1.21.1-3.26.18.2235.toml"
+hash = "7aabd6bcc911a1072898ef6519f3a0c842562f36c469f7d376332b7153fa9a7b"
 
 [[files]]
-file = "mods/sophisticatedcore-1.21.1-1.5.7.2381.jar"
-hash = "33ff373cd62e2bef84ca5dd18ffea1c7508842a3156d021f1a0101063f69fb39"
+file = "mods/sophisticatedcore-1.21.1-1.5.21.2439.jar"
+hash = "ab80131de21ee1e18d29849136b05b5509d0cadff8c8303514d6d3dbd8c9e476"
 
 [[files]]
-file = "mods/sophisticatedcore-1.21.1-1.5.7.2381.toml"
-hash = "2fd2fbf893692ecd7a98cd44ad39801e6a355c649c84bb44af942b6b3a9e10fd"
+file = "mods/sophisticatedcore-1.21.1-1.5.21.2439.toml"
+hash = "aaf37924812f3b9b929397536603d746b9fd2d76d5a49c2082b1fecb60b833a2"
 
 [[files]]
 file = "mods/tfmg-1.21.1-1.3.2a-community.jar"
@@ -677,20 +685,20 @@ file = "mods/truenorth-0.1.2.toml"
 hash = "ab2e5d95bc86a3b6385d942c6563aadbc8ed51b5b8d3998bf1295573171e1d26"
 
 [[files]]
-file = "mods/vista-1.21.1-5.5.7-neoforge.jar"
-hash = "b2f36765dcc7c3f2172683c5df094f69ed9ff01394d62a776699dd167e49f790"
+file = "mods/vista-1.21.1-5.6.0-neoforge.jar"
+hash = "a1015949e1b86b393a6793d8130e9aa4a326c10c4460d6b53b354dca7a679d9b"
 
 [[files]]
-file = "mods/vista-1.21.1-5.5.7-neoforge.toml"
-hash = "cbbc26d073ca2f7aba38b2f79a8efe5ee2d8edfb3296b5086ecb3e48ed659eab"
+file = "mods/vista-1.21.1-5.6.0-neoforge.toml"
+hash = "24b48c4fffd431485da80da0a763c6c5f2b6b0a4fbcd0f965ae8e4ae2ada4c7b"
 
 [[files]]
-file = "mods/voicechat-neoforge-1.21.1-2.6.24.jar"
-hash = "7af3bbc34948cc0f833946fd4b0d2db7ed608f67a12702be4df6f731a4b66290"
+file = "mods/voicechat-neoforge-1.21.1-2.6.27.jar"
+hash = "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df"
 
 [[files]]
-file = "mods/voicechat-neoforge-1.21.1-2.6.24.toml"
-hash = "446318f22d2d080cb80a1358ae80a8cf360e7d291cf61c5b3a4d9bd8f59db829"
+file = "mods/voicechat-neoforge-1.21.1-2.6.27.toml"
+hash = "f567397a74c41bfecc8bbe46a847793a3bfc5090bed5782b877c58d98266ac45"
 
 [[files]]
 file = "mods/voxy-0.2.16-beta+1.21.11.jar"

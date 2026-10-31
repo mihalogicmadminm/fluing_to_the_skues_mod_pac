@@ -1,0 +1,7 @@
+name = "CBCmoreshells-1.5.1" 
+filename = "CBCmoreshells-1.5.1.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

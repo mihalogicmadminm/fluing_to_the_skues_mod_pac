@@ -1,0 +1,7 @@
+name = "sophisticatedcore-1.21.1-1.5.21.2439" 
+filename = "sophisticatedcore-1.21.1-1.5.21.2439.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false
