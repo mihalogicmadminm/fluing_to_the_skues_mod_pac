@@ -1,0 +1,7 @@
+name = "create_submarine-3.4.8" 
+filename = "create_submarine-3.4.8.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

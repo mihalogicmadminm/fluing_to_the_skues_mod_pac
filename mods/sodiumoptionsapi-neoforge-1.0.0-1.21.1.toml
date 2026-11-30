@@ -1,0 +1,7 @@
+name = "sodiumoptionsapi-neoforge-1.0.0-1.21.1" 
+filename = "sodiumoptionsapi-neoforge-1.0.0-1.21.1.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

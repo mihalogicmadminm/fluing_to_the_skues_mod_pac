@@ -1,0 +1,7 @@
+name = "kotlinforforge-5.13.0-all" 
+filename = "kotlinforforge-5.13.0-all.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

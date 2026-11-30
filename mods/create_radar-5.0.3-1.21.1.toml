@@ -1,7 +1,0 @@
-name = "create_radar-5.0.3-1.21.1" 
-filename = "create_radar-5.0.3-1.21.1.jar" 
-side = "both" 
- 
-[download] 
-mode = "lite" 
-update = false

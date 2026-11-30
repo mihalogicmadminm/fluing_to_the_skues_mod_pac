@@ -1,0 +1,7 @@
+name = "octo-arms-2.0.0-beta.159-mc1.21.1" 
+filename = "octo-arms-2.0.0-beta.159-mc1.21.1.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

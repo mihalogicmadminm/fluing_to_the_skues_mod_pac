@@ -1,7 +1,0 @@
-name = "ftb-quests-neoforge-2101.1.37" 
-filename = "ftb-quests-neoforge-2101.1.37.jar" 
-side = "both" 
- 
-[download] 
-mode = "lite" 
-update = false

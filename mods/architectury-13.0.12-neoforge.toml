@@ -1,0 +1,7 @@
+name = "architectury-13.0.12-neoforge" 
+filename = "architectury-13.0.12-neoforge.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

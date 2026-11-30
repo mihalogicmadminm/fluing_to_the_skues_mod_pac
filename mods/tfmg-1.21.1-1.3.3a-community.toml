@@ -1,0 +1,7 @@
+name = "tfmg-1.21.1-1.3.3a-community" 
+filename = "tfmg-1.21.1-1.3.3a-community.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

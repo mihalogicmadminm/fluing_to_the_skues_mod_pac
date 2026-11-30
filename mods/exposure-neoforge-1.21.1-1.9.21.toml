@@ -1,0 +1,7 @@
+name = "exposure-neoforge-1.21.1-1.9.21" 
+filename = "exposure-neoforge-1.21.1-1.9.21.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

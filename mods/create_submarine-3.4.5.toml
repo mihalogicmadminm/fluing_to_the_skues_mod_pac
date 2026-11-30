@@ -1,7 +1,0 @@
-name = "create_submarine-3.4.5" 
-filename = "create_submarine-3.4.5.jar" 
-side = "both" 
- 
-[download] 
-mode = "lite" 
-update = false

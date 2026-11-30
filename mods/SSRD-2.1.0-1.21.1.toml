@@ -1,0 +1,7 @@
+name = "SSRD-2.1.0-1.21.1" 
+filename = "SSRD-2.1.0-1.21.1.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

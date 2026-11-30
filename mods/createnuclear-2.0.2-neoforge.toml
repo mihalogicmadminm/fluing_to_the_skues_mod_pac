@@ -1,0 +1,7 @@
+name = "createnuclear-2.0.2-neoforge" 
+filename = "createnuclear-2.0.2-neoforge.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

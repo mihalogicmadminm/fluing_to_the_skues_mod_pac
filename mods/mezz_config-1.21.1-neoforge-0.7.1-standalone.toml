@@ -1,0 +1,7 @@
+name = "mezz_config-1.21.1-neoforge-0.7.1-standalone" 
+filename = "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

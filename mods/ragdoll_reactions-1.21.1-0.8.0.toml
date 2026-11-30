@@ -1,0 +1,7 @@
+name = "ragdoll_reactions-1.21.1-0.8.0" 
+filename = "ragdoll_reactions-1.21.1-0.8.0.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

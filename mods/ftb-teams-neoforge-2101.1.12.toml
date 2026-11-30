@@ -1,0 +1,7 @@
+name = "ftb-teams-neoforge-2101.1.12" 
+filename = "ftb-teams-neoforge-2101.1.12.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

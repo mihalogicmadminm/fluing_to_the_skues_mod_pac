@@ -1,0 +1,7 @@
+name = "sable_player_ragdoll-1.21.1-0.8.1" 
+filename = "sable_player_ragdoll-1.21.1-0.8.1.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

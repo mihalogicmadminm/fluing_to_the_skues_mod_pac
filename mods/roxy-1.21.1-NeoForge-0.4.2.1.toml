@@ -1,0 +1,7 @@
+name = "roxy-1.21.1-NeoForge-0.4.2.1" 
+filename = "roxy-1.21.1-NeoForge-0.4.2.1.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false

@@ -1,7 +1,0 @@
-name = "octo-arms-1.6.0+mc1.21.1" 
-filename = "octo-arms-1.6.0+mc1.21.1.jar" 
-side = "both" 
- 
-[download] 
-mode = "lite" 
-update = false

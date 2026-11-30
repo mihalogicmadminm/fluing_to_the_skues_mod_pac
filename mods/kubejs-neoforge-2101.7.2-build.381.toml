@@ -1,0 +1,7 @@
+name = "kubejs-neoforge-2101.7.2-build.381" 
+filename = "kubejs-neoforge-2101.7.2-build.381.jar" 
+side = "both" 
+ 
+[download] 
+mode = "lite" 
+update = false
